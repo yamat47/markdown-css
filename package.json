@@ -20,5 +20,12 @@
   "homepage": "https://github.com/yamat47/markdown-css#readme",
   "devDependencies": {
     "sass": "^1.32.8"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "npm",
+      "version": ">=11.17.0",
+      "onFail": "error"
+    }
   }
 }
