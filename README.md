@@ -25,3 +25,7 @@ import '@yamat47/markdown-css/markdown.css'
   <!-- Here is markdown content -->
 </div>
 ```
+
+## Agent skills
+
+The skills under `.claude/skills/` are installed from [yamat47/github-toolkit](https://github.com/yamat47/github-toolkit), so do not edit them here. `.github/workflows/update-skills.yml` opens a pull request with their updates every month.
